@@ -1,118 +1,54 @@
-<h1 align="center">Hi 👋, I'm Debopriyo Das</h1>
-<h3 align="center">Self-taught software developer with 5+ years of hands-on experience, pursuing a Master's in Computer Science. Skilled in AI and Full-stack development.</h3>
+<div align="center">
+  
+# 👋 Hi, I'm Debopriyo Das
+### AI & Full-Stack Developer | CS Graduate Student
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dragon4926&theme=dark" alt="GitHub Streak" />
-  <img src="https://github-readme-stats.vercel.app/api?username=dragon4926&show_icons=true&locale=en&theme=dark" alt="GitHub Stats" />
-</p>
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=dragon4926&theme=tokyonight)](https://github.com/dragon4926)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dragon4926&show_icons=true&theme=tokyonight)](https://github.com/dragon4926)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dragon4926&layout=compact&theme=tokyonight)](https://github.com/dragon4926)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dragon4926&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+[![Profile Views](https://komarev.com/ghpvc/?username=dragon4926&color=blueviolet&style=flat-square)](https://github.com/dragon4926)
+[![Twitter Follow](https://img.shields.io/twitter/follow/dragon4926?style=for-the-badge&logo=twitter&color=blue)](https://twitter.com/dragon4926)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/dragon4926)
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@code_dot_deb)
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=dragon4926&theme=onedark" alt="GitHub Trophies" />
-  </a>
-</p>
+</div>
 
-<p align="center">
-  <a href="https://twitter.com/dragon4926" target="_blank">
-    <img src="https://img.shields.io/twitter/follow/dragon4926?logo=twitter&style=for-the-badge" alt="Twitter Follow" />
-  </a>
-</p>
+## 🚀 About Me
+- 🎓 Pursuing Master's in Computer Science
+- 💻 5+ years of software development experience
+- 🤖 Specializing in AI and Full-stack development
+- 📫 Reach me at: [deadeye.040104+github@gmail.com](mailto:deadeye.040104@gmail.com)
 
-<h3 align="left">🔭 Current Projects</h3>
-<ul>
-  <li>I’m currently working on <a href="https://github.com/Dragon4926/sign-gpt">Sign Language Translator</a>.</li>
-  <li>I’m looking to collaborate on <a href="https://github.com/julep-ai/julep">Julep AI</a>.</li>
-</ul>
+## 🔭 Current Projects
+- 🤖 [Visual Symphony](https://github.com/Dragon4926/visual-symphony) - Bring images to life with sound! This Python tool uses AI to create audio narratives from images via VisualSymphony.
 
-<h3 align="left">🌱 Learning</h3>
-<ul>
-  <li>Machine Learning and AI</li>
-</ul>
+- 🧠 Contributing to [Julep AI](https://github.com/julep-ai/julep) - Open for collaboration
 
-<h3 align="left">📂 My Projects</h3>
-<ul>
-  <li>All of my projects are available at <a href="https://github.com/Dragon4926/">GitHub</a>.</li>
-</ul>
+## 💻 Tech Stack
 
-<h3 align="left">📫 How to Reach Me</h3>
-<ul>
-  <li>Email: <a href="mailto:deadeye.040104@gmail.com">deadeye.040104@gmail.com</a></li>
-</ul>
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-<h3 align="left">🤝 Connect with Me</h3>
-<p align="left">
-  <a href="https://twitter.com/dragon4926" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" />
-  </a>
-  <a href="https://linkedin.com/in/dragon4926" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://www.youtube.com/@code_dot_deb?sub_confirmation=1" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40" />
-  </a>
-</p>
+### AI/ML
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-<h3 align="left">🛠️ Languages and Tools</h3>
-<p align="center">
-  <a href="https://www.gnu.org/software/bash/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="Bash" width="40" height="40" />
-  </a>
-  <a href="https://www.cprogramming.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40" />
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40" />
-  </a>
-  <a href="https://www.docker.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40" />
-  </a>
-  <a href="https://expressjs.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express" width="40" height="40" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" />
-  </a>
-  <a href="https://kubernetes.io" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="40" height="40" />
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40" />
-  </a>
-  <a href="https://www.mysql.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40" />
-  </a>
-  <a href="https://www.nginx.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="Nginx" width="40" height="40" />
-  </a>
-  <a href="https://nodejs.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40" />
-  </a>
-  <a href="https://opencv.org/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="OpenCV" width="40" height="40" />
-  </a>
-  <a href="https://pandas.pydata.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40" />
-  </a>
-  <a href="https://www.python.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" />
-  </a>
-  <a href="https://pytorch.org/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" width="40" height="40" />
-  </a>
-  <a href="https://reactjs.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40" />
-  </a>
-  <a href="https://scikit-learn.org/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn" width="40" height="40" />
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="TailwindCSS" width="40" height="40" />
-  </a>
-  <a href="https://www.tensorflow.org" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" width="40" height="40" />
-  </a>
-</p>
+### Web Development
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+### Database & DevOps
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
+## 📊 GitHub Trophies
+[![Trophy](https://github-profile-trophy.vercel.app/?username=dragon4926&theme=nord&column=7)](https://github.com/dragon4926)
